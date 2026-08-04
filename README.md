@@ -23,6 +23,7 @@ Both the backend and frontend hot-reload as you edit.
 
 ```bash
 # terminal 1 — backend on :8000
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 
@@ -36,8 +37,8 @@ npm run dev
 
 ```bash
 make test            # in Docker
-# or
-pytest               # locally
+# or, locally (with the .venv from above activated)
+pytest
 ```
 
 The `tests/test_orders.py` suite passes out of the box.
