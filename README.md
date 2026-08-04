@@ -69,13 +69,10 @@ Things worth thinking about (and talking through):
 
 ### Optional frontend task
 
-If you have time, the React form can help the *client* avoid duplicate submits.
-See the `OPTIONAL FRONTEND TASK` note in
-`frontend/src/components/OrderForm.jsx`:
-
-1. Auto-generate an `Idempotency-Key` per checkout and **reuse it across
-   retries** of the same attempt (rotate it when a new attempt starts).
-2. Disable the submit button while a request is in flight.
+If you have time, make the client itself resistant to accidental duplicate
+submits. See the `OPTIONAL FRONTEND TASK` note in
+`frontend/src/components/OrderForm.jsx`: disable the submit button while a
+request is in flight, so an impatient double-click can't fire two requests.
 
 ## Project layout
 

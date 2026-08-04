@@ -12,15 +12,12 @@ export const api = {
   getOrders: () => fetch("/orders").then((r) => r.json()),
   getCharges: () => fetch("/charges").then((r) => r.json()),
 
-  createOrder: (body, idempotencyKey) => {
-    const headers = { "Content-Type": "application/json" };
-    if (idempotencyKey) headers["Idempotency-Key"] = idempotencyKey;
-    return fetch("/orders", {
+  createOrder: (body) =>
+    fetch("/orders", {
       method: "POST",
-      headers,
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
-    }).then(json);
-  },
+    }).then(json),
 
   reset: () => fetch("/reset", { method: "POST" }).then(json),
 };

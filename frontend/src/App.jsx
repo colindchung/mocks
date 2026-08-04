@@ -25,8 +25,8 @@ export default function App() {
   return (
     <div className="page">
       <header>
-        <h1>☕ Checkout API — Idempotency Demo</h1>
-        <p>Use “Send twice” to reproduce the double-charge bug you need to fix.</p>
+        <h1>☕ Checkout</h1>
+        <p>Place an order below. Use “Send twice” to simulate a retry.</p>
       </header>
 
       <main>
