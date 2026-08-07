@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+.pytest_cache/
+.DS_Store
+
+# frontend
+node_modules/
+frontend/dist/
+
+# interviewer-only materials — never share with the candidate
+**/INTERVIEWER.md
